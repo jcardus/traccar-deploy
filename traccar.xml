@@ -32,8 +32,8 @@
     }
     </entry>
 
-    <entry key='geocoder.type'>nominatim</entry>
-    <entry key='geocoder.url'>http://localhost:3000/reverse</entry>
+    <entry key='geocoder.type'>google</entry>
+    <entry key='geocoder.key'>${GEOCODER_KEY}</entry>
     <entry key='geocoder.format'>%f</entry>
     <entry key='geocoder.onRequest'>true</entry>
     <entry key='geocoder.ignorePositions'>false</entry>
